@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kak-ustanovit-vpn.vercel.app/sitemap.xml
